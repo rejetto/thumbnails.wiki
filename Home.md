@@ -1,6 +1,5 @@
 Files downloaded by the plugin
-[common.zip](https://github.com/rejetto/thumbnails/files/11563369/common.zip)
-[darwin-arm64.zip](https://github.com/rejetto/thumbnails/files/11563370/darwin-arm64.zip)
-[darwin.zip](https://github.com/rejetto/thumbnails/files/11563372/darwin.zip)
-[linux.zip](https://github.com/rejetto/thumbnails/files/11563373/linux.zip)
-[win32.zip](https://github.com/rejetto/thumbnails/files/11563374/win32.zip)
+[darwin-arm64.zip](https://github.com/rejetto/thumbnails/files/11582244/darwin-arm64.zip)
+[common.zip](https://github.com/rejetto/thumbnails/files/11582245/common.zip)
+[win32-x64.zip](https://github.com/rejetto/thumbnails/files/11582246/win32-x64.zip)
+[linux-x64.zip](https://github.com/rejetto/thumbnails/files/11582247/linux-x64.zip)
